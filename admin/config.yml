@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: momentclicks01/moment-clicks-website
+  repo: momentcliks01/moment-clicks-website
   branch: main
 
 media_folder: "images/uploads"
