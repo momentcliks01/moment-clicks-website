@@ -1,0 +1,28 @@
+backend:
+  name: github
+  repo: momentclicks01/moment-clicks-website
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "pages"
+    label: "Website Pages"
+    files:
+      - label: "Homepage"
+        name: "home"
+        file: "content/home.json"
+        fields:
+          - label: "Main Heading"
+            name: "title"
+            widget: "string"
+
+          - label: "Welcome Message"
+            name: "description"
+            widget: "text"
+
+          - label: "Homepage Photograph"
+            name: "hero_image"
+            widget: "image"
+            required: false
